@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+logs/*.log
+saves/*.json
+
+saves/language.txt
+.env
+.env.*
+*.tmp

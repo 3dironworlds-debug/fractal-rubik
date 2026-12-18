@@ -1,0 +1,10 @@
+FRACTAL RUBIK 0.4.3
+version=0.4.3
+release_date=2026-11-03
+engine=Python
+renderer=PyGfx 0.17.0 / WGPU 0.32.0
+features=clickable_in_canvas_ui;full_legal_scramble_on_start;timed_stopwatch;free_no_timer;pause_resume;visual_28_rubik_win;win_overlay;record_best_time;game_session_sidecar;old_save_compatibility;undo_redo_free;overlay_safe
+save_format=fractal-rubik-stage1-v1
+history_format=fractal-rubik-history-v1
+gameplay_format=fractal-rubik-gameplay-v1
+status=P04.2 HUD overlay draw-order, RTL direction and concise Persian captions fixed; tests PASS; real Windows GPU unverified

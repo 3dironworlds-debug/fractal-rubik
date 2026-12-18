@@ -1,0 +1,30 @@
+FRACTAL RUBIK - STAGE 04.2 / Version 0.4.2
+======================================
+A COMPLETE ZIP (not a patch). Fixes missing menu/button text and RTL Persian labels, plus P04 HUD startup error. No dependency changes.
+
+1. Unzip this package.
+2. Copy the CONTENTS of Fractal_Rubik into your current game directory.
+   Example: H:\My_Engines\Behzad_Rubic\Project
+3. Overwrite existing source files when prompted.
+4. DO NOT delete .venv, .cache, saves, logs, settings or personal projects.
+5. Run run.bat. First installation needs Internet; existing P03 deps are reused.
+
+At launch the Rubik is scrambled. CLICK "بازی آزاد" (Free) or
+"بازی زمان‌دار" (Timed) on the LEFT UI PANEL to start.
+
+Mouse LEFT SWIPE = twist layer; RIGHT DRAG = orbit camera;
+MIDDLE DRAG = pan; WHEEL = zoom.
+All essential actions now have GUI buttons; keyboard is OPTIONAL.
+
+WIN: all 27 mini-Rubiks + 6 exterior faces of the large Rubik have uniform colors.
+TIMED: stopwatch + best time; no undo / mid-run reshuffle.
+FREE: no timer, undo/redo and scramble allowed.
+
+Saved states are compatible with stages P01, P02 and P03.
+Game session info is stored separately in saves/game_session.json.
+Best time is stored in saves/best_times.json.
+
+Test: test.bat
+Docs: README.fa.md (Persian)
+Graphics: PyGfx 0.17.0 + WGPU 0.32.0
+Status: 93 CPU/GPU-mock tests PASS; real Windows GPU is not tested here.

@@ -1,0 +1,8 @@
+# Verified public releases as of 2026-11-03.
+# Keep the versions fixed so overlay updates do not silently change the renderer.
+pygfx==0.17.0
+wgpu==0.32.0
+rendercanvas==2.7.2
+glfw==2.11.0
+pylinalg==0.6.8
+numpy>=2.1,<3
